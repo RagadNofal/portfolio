@@ -23,13 +23,13 @@ particlesJS('particles-js',
       }
     },
     "color": {
-      "value": "#FFAC00"
+      "value": "#17a2b8"
     },
     "shape": {
       "type": "circle",
       "stroke": {
         "width": 0,
-        "color": "#FFAC00"
+        "color": "#17a2b8"
       },
       "polygon": {
         "nb_sides": 3
@@ -63,7 +63,7 @@ particlesJS('particles-js',
     "line_linked": {
       "enable": true,
       "distance": 150,
-      "color": "#FFAC00",
+      "color": "#fff",
       "opacity": 0.4,
       "width": 1
     },
